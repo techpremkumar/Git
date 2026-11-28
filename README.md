@@ -25,15 +25,14 @@ Git/
 └── examples/
     ├── html/
     │   ├── index.html
-    │   └── saud.html
+    │   └── profile-page.html
     ├── javascript/
     │   └── index.js
     └── notes/
-        ├── r.md
-        └── ays hu.txt
+        └── learning-notes.md
 ```
 
-The `examples/` directory retains small practice files from the original repository. They are examples, not application entry points.
+The `examples/` directory contains minimal practice files. These are examples, not a deployable application.
 
 ## Prerequisites
 
